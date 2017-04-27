@@ -1,4 +1,4 @@
-# API Structure
+### API URL Structure
 
 * `^admin/`
 * `^api-auth/`

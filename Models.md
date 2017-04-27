@@ -6,7 +6,7 @@ Evoca is built to be as flexible as possible:
   * **Record** {abstract} ( Smallest info. unit, it describes a single incident sent by an user )
     * **OjoVozRecord** ( A child of **Record** with specialized variables and methods)
 * **TimeBot** {abstract} ( A helper class to manage time events )
-* **ChannelType** ( A configuration file for **channels**, it should be a bunch of templates )
-* **Dimension** ( To define yet )
+* **ChannelType** ( A configuration file for **channels**, it contains a set of **Dimensions**)
+  * **Dimension** ( To define yet )
 
 

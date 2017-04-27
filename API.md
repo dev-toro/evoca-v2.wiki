@@ -2,9 +2,9 @@
 
 * **Level 0**
   * `/admin/`
+* **Level 1 {API}**
   * `/api-auth/`
   * `/api-token-auth/`
-* **Level 1 {API}**
   * `/api/v1/`
   * `/api/v1/channel/`
   * `/api/v1/channel/{channel_pk}/`

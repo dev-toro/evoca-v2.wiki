@@ -17,3 +17,5 @@
   * `^api/v1/ ^\.(?P<format>[a-z0-9]+)/?$ [name='api-root']`
   * `^api/v1/ ^channel/(?P<channel_pk>[^/.]+)/records/$ [name='records-list']`
   * `^api/v1/ ^channel/(?P<channel_pk>[^/.]+)/records/(?P<pk>[^/.]+)/$ [name='records-detail']`
+
+**NOTE:** Evoca v2 API supports both Token and User authentication
